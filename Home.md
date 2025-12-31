@@ -1,1 +1,1 @@
-<h1>To view the wiki documentation for the iWebEchoppe-miscellanea extension, please click on this link <a href="https://infologick.github.io/iWebEchoppe-miscellanea/index.htm">infologick.github.io/iWebEchoppe-miscellanea</a>...</h1>
+<h1>To view the wiki documentation (with Google's translation) for the Opencart's iWebEchoppe-miscellanea extension, please click on this link <a href="https://infologick.github.io/iWebEchoppe-miscellanea/index.htm">infologick.github.io/iWebEchoppe-miscellanea</a>...</h1>
